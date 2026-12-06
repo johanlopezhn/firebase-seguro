@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/action_error_no_fatal"
+        android:title="@string/menu_error_no_fatal" />
+    <item
+        android:id="@+id/action_fallo_fatal"
+        android:title="@string/menu_fallo_fatal" />
+    <item
+        android:id="@+id/action_logout"
+        android:title="@string/menu_cerrar_sesion" />
+</menu>

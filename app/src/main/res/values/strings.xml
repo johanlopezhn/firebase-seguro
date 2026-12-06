@@ -1,0 +1,55 @@
+<resources>
+    <string name="app_name">Empleados Firebase</string>
+    <string name="title_add_edit">Empleado</string>
+    <string name="hint_nombre">Nombre</string>
+    <string name="hint_apellido">Apellido</string>
+    <string name="hint_puesto">Puesto</string>
+    <string name="hint_departamento">Departamento</string>
+    <string name="hint_correo">Correo electrónico</string>
+    <string name="hint_telefono">Teléfono</string>
+    <string name="hint_salario">Salario</string>
+    <string name="hint_fecha_ingreso">Fecha de ingreso (dd/mm/aaaa)</string>
+    <string name="btn_guardar">Guardar</string>
+    <string name="btn_cancelar">Cancelar</string>
+    <string name="btn_eliminar">Eliminar</string>
+    <string name="msg_guardado">Empleado guardado correctamente</string>
+    <string name="msg_actualizado">Empleado actualizado correctamente</string>
+    <string name="msg_eliminado">Empleado eliminado correctamente</string>
+    <string name="msg_error">Error de conexión o datos inválidos</string>
+    <string name="msg_campos_obligatorios">Todos los campos son obligatorios</string>
+    <string name="msg_confirmar_eliminar">¿Desea eliminar este empleado?</string>
+    <string name="si">Sí</string>
+    <string name="no">No</string>
+    <string name="buscar">Buscar por nombre o departamento</string>
+    <string name="nuevo_empleado">Nuevo empleado</string>
+
+    <!-- Tarea 3.2: autenticación, notificaciones y Crashlytics -->
+    <string name="titulo_login">Iniciar sesión</string>
+    <string name="titulo_registro">Crear cuenta</string>
+    <string name="hint_password">Contraseña</string>
+    <string name="hint_confirmar_password">Confirmar contraseña</string>
+    <string name="btn_iniciar_sesion">Iniciar sesión</string>
+    <string name="btn_ir_registro">¿No tiene cuenta? Regístrese</string>
+    <string name="btn_registrarse">Registrarse</string>
+    <string name="btn_volver_login">Volver al inicio de sesión</string>
+    <string name="menu_cerrar_sesion">Cerrar sesión</string>
+    <string name="menu_error_no_fatal">Probar error no fatal</string>
+    <string name="menu_fallo_fatal">Provocar fallo de prueba</string>
+    <string name="msg_correo_invalido">Ingrese un correo válido</string>
+    <string name="msg_password_requerida">Ingrese su contraseña</string>
+    <string name="msg_password_corta">La contraseña debe tener al menos 6 caracteres</string>
+    <string name="msg_password_no_coincide">Las contraseñas no coinciden</string>
+    <string name="msg_credenciales_incorrectas">Correo o contraseña incorrectos</string>
+    <string name="msg_login_error">No se pudo iniciar sesión. Revise su conexión</string>
+    <string name="msg_registro_ok">Cuenta creada correctamente</string>
+    <string name="msg_registro_error">No se pudo crear la cuenta</string>
+    <string name="msg_correo_en_uso">Ese correo ya está registrado</string>
+    <string name="msg_nombre_largo">El nombre no puede superar 60 caracteres</string>
+    <string name="msg_salario_invalido">El salario debe ser un número mayor que cero</string>
+    <string name="msg_permiso_denegado">Permiso denegado: solo el dueño del registro puede modificarlo o eliminarlo</string>
+    <string name="msg_notificaciones_denegadas">Sin el permiso no se mostrarán las notificaciones</string>
+    <string name="msg_error_no_fatal_registrado">Error no fatal enviado a Crashlytics</string>
+    <string name="msg_confirmar_fallo">¿Provocar un fallo de prueba? La app se cerrará</string>
+    <string name="canal_nombre">Avisos generales</string>
+    <string name="canal_descripcion">Notificaciones de la app de empleados</string>
+</resources>

@@ -1,0 +1,17 @@
+# Android / Gradle
+.gradle/
+build/
+*/build/
+local.properties
+*.iml
+.idea/
+*.apk
+*.aab
+
+# Firebase
+app/google-services.json
+!app/google-services.json.example
+
+# OS
+.DS_Store
+Thumbs.db
